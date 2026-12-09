@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área de Ativação | Ciclo de Prosperidade 2027</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2 { font-family: 'Cinzel', serif; }
+        .gold-gradient {
+            background: linear-gradient(135deg, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+        }
+        audio::-webkit-media-controls-panel {
+            background-color: #f1f5f9;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-slate-900 text-white py-12 px-4 text-center relative overflow-hidden">
+        <div class="relative z-10">
+            <div class="inline-block p-3 rounded-full bg-amber-500/20 text-amber-400 mb-4">
+                <i data-lucide="sparkles" class="w-8 h-8"></i>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-bold mb-2">Portal de Ativação Espiritual</h1>
+            <p class="text-slate-400 max-w-xl mx-auto font-light">
+                Ouça as orações guiadas para alinhar sua frequência com a abundância e a proteção divina.
+            </p>
+        </div>
+        <!-- Glow effect -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-amber-500/10 blur-[100px] rounded-full"></div>
+    </header>
+
+    <!-- Audio List -->
+    <main class="max-w-3xl mx-auto py-16 px-4">
+        
+        <div class="space-y-8">
+            
+            <!-- Audio Item 1 -->
+            <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 hover:border-amber-300 transition-all group">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-12 h-12 gold-gradient rounded-2xl flex items-center justify-center shadow-md">
+                        <i data-lucide="sun" class="text-white w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-slate-900">Oração da Manhã: Abertura de Portas</h3>
+                        <p class="text-sm text-slate-500">Ideal para ouvir ao acordar e atrair prosperidade.</p>
+                    </div>
+                </div>
+                <audio controls class="w-full h-10">
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Seu navegador não suporta a reprodução de áudio.
+                </audio>
+            </div>
+
+            <!-- Audio Item 2 -->
+            <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 hover:border-amber-300 transition-all group">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-12 h-12 gold-gradient rounded-2xl flex items-center justify-center shadow-md">
+                        <i data-lucide="moon" class="text-white w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-slate-900">Oração da Noite: Limpeza e Proteção</h3>
+                        <p class="text-sm text-slate-500">Para blindar sua casa e família enquanto você dorme.</p>
+                    </div>
+                </div>
+                <audio controls class="w-full h-10">
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+                    Seu navegador não suporta a reprodução de áudio.
+                </audio>
+            </div>
+
+            <!-- Audio Item 3 -->
+            <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 hover:border-amber-300 transition-all group">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-12 h-12 gold-gradient rounded-2xl flex items-center justify-center shadow-md">
+                        <i data-lucide="zap" class="text-white w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg text-slate-900">Ativação de Emergência Financeira</h3>
+                        <p class="text-sm text-slate-500">Para momentos de angústia e necessidade urgente.</p>
+                    </div>
+                </div>
+                <audio controls class="w-full h-10">
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+                    Seu navegador não suporta a reprodução de áudio.
+                </audio>
+            </div>
+
+        </div>
+
+        <!-- Footer Note -->
+        <div class="mt-16 text-center p-8 bg-amber-50 rounded-3xl border border-amber-100">
+            <i data-lucide="info" class="w-6 h-6 text-amber-600 mx-auto mb-3"></i>
+            <p class="text-sm text-amber-800 leading-relaxed">
+                Para melhores resultados, utilize fones de ouvido e procure um lugar tranquilo. <br>
+                <strong>A fé é a chave para a manifestação da abundância.</strong>
+            </p>
+        </div>
+    </main>
+
+    <footer class="py-8 text-center text-slate-400 text-xs">
+        &copy; 2026 Ciclo de Prosperidade | Portal de Ativação
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
