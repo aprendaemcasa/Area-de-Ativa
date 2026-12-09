@@ -9,12 +9,20 @@
 :root{--navy:#0f172a;--gold:#c49a3a;--gold-light:#f5e6b2;--ink:#263244;--muted:#718096;--line:#e7eaf0}
 *{box-sizing:border-box}
 body{margin:0;background:#f4f6f9;color:var(--ink);font-family:Inter,Arial,sans-serif}
-header{background:radial-gradient(ellipse at 50% 0%,#334155 0%,#0f172a 68%);color:white;text-align:center;padding:54px 18px 48px}
+header{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(110deg,rgba(8,15,30,.94),rgba(15,23,42,.72)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=85') center 48%/cover;color:white;text-align:center;padding:76px 18px 68px}
+header:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 50% 15%,rgba(212,166,74,.25),transparent 48%)}
+.hero-kicker{display:inline-block;padding:7px 13px;border:1px solid rgba(245,214,139,.5);border-radius:999px;color:#f5d98f;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px}
+.hero-subtitle{font-family:Georgia,serif;font-size:clamp(15px,2.5vw,19px);color:#f5e6b2!important;margin:0 auto 10px!important}
+.hero-divider{width:74px;height:2px;background:linear-gradient(90deg,transparent,#d7ad55,transparent);margin:20px auto 0}
 .spark{display:inline-grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#c49a3a25;color:#f4d477;font-size:28px;margin-bottom:14px}
 h1{font-family:Georgia,serif;font-size:clamp(26px,5vw,38px);margin:0 0 12px}
 header p{color:#cbd5e1;max-width:590px;line-height:1.6;margin:auto;font-size:14px}
 main{max-width:780px;margin:0 auto;padding:34px 16px 60px}
 .category{background:white;border:1px solid var(--line);border-radius:22px;padding:22px;margin:0 0 22px;box-shadow:0 8px 28px #17203308}
+.category-cover{height:145px;border-radius:16px;overflow:hidden;margin:-5px -5px 19px;position:relative;background:#172033}
+.category-cover img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.88)}
+.category-cover:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,17,31,.72),rgba(9,17,31,.08))}
+.category-cover span{position:absolute;z-index:1;left:18px;bottom:15px;color:#fff;font:italic 18px Georgia,serif;text-shadow:0 2px 8px #000}
 .category-heading{display:flex;gap:14px;align-items:center;margin-bottom:20px}
 .category-icon{width:48px;height:48px;flex:0 0 48px;border-radius:15px;background:linear-gradient(135deg,#bf953f,#fcf6ba,#aa771c);display:grid;place-items:center;color:white;font-size:25px;text-shadow:0 1px 2px #80601c}
 h2{font:700 18px Georgia,serif;color:#172033;margin:0 0 5px}
@@ -49,12 +57,16 @@ footer{text-align:center;padding:20px;color:#9aa3af;font-size:11px}
 <body>
 <header>
   <div class="spark">✦</div>
+  <div class="hero-kicker">Ciclo de Prosperidade 2027</div>
   <h1>Portal de Ativação Espiritual</h1>
-  <p>Ouça as orações guiadas para alinhar sua frequência com a abundância e a proteção divina.</p>
+  <p class="hero-subtitle">Um momento de fé, paz e renovação.</p>
+  <p>Ouça as orações guiadas e reserve alguns minutos para fortalecer sua conexão espiritual.</p>
+  <div class="hero-divider"></div>
 </header>
 <main>
 
       <section class="category">
+        <div class="category-cover"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85" alt="Luz dourada do amanhecer sobre a paisagem" loading="lazy"><span>Comece o dia com fé</span></div>
         <div class="category-heading">
           <div class="category-icon">☀</div>
           <div><h2>Oração da Manhã: Abertura de Portas</h2><p>Ideal para ouvir ao acordar e atrair prosperidade.</p></div>
@@ -168,6 +180,7 @@ footer{text-align:center;padding:20px;color:#9aa3af;font-size:11px}
       </section>
 
       <section class="category">
+        <div class="category-cover"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85" alt="Céu noturno estrelado" loading="lazy"><span>Encontre paz e proteção</span></div>
         <div class="category-heading">
           <div class="category-icon">☾</div>
           <div><h2>Oração da Noite: Limpeza e Proteção</h2><p>Para blindar sua casa e família enquanto você dorme.</p></div>
@@ -281,6 +294,7 @@ footer{text-align:center;padding:20px;color:#9aa3af;font-size:11px}
       </section>
 
       <section class="category">
+        <div class="category-cover"><img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85" alt="Luz dourada refletindo na água" loading="lazy"><span>Fortaleça sua confiança</span></div>
         <div class="category-heading">
           <div class="category-icon">ϟ</div>
           <div><h2>Ativação de Emergência Financeira</h2><p>Para momentos de angústia e necessidade urgente.</p></div>
