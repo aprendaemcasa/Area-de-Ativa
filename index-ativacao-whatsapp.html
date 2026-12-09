@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Área de Ativação | Ciclo de Prosperidade 2027</title>
+<script src="https://assets.mediadelivery.net/playerjs/player-0.1.0.min.js"></script>
+<style>
+:root{--navy:#0f172a;--gold:#c49a3a;--gold-light:#f5e6b2;--ink:#263244;--muted:#718096;--line:#e7eaf0}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f9;color:var(--ink);font-family:Inter,Arial,sans-serif}
+header{background:radial-gradient(ellipse at 50% 0%,#334155 0%,#0f172a 68%);color:white;text-align:center;padding:54px 18px 48px}
+.spark{display:inline-grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#c49a3a25;color:#f4d477;font-size:28px;margin-bottom:14px}
+h1{font-family:Georgia,serif;font-size:clamp(26px,5vw,38px);margin:0 0 12px}
+header p{color:#cbd5e1;max-width:590px;line-height:1.6;margin:auto;font-size:14px}
+main{max-width:780px;margin:0 auto;padding:34px 16px 60px}
+.category{background:white;border:1px solid var(--line);border-radius:22px;padding:22px;margin:0 0 22px;box-shadow:0 8px 28px #17203308}
+.category-heading{display:flex;gap:14px;align-items:center;margin-bottom:20px}
+.category-icon{width:48px;height:48px;flex:0 0 48px;border-radius:15px;background:linear-gradient(135deg,#bf953f,#fcf6ba,#aa771c);display:grid;place-items:center;color:white;font-size:25px;text-shadow:0 1px 2px #80601c}
+h2{font:700 18px Georgia,serif;color:#172033;margin:0 0 5px}
+.category-heading p{font-size:13px;color:var(--muted);margin:0;line-height:1.45}
+.audio-list{display:grid;gap:12px}
+.audio-card{position:relative;display:flex;gap:12px;align-items:center;background:#f0f2f5;border-radius:16px;padding:13px 14px;min-width:0}
+.avatar{width:39px;height:39px;flex:0 0 39px;border-radius:50%;display:grid;place-items:center;background:#dce6df;color:#47745b;font-size:19px}
+.audio-main{flex:1;min-width:0}
+.audio-topline{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+.audio-topline strong{font-size:13px;color:#263244}
+.status{font-size:10px;color:#8a95a3;white-space:nowrap}
+.audio-controls{display:flex;align-items:center;gap:11px}
+.play-button{width:38px;height:38px;flex:0 0 38px;border:0;border-radius:50%;background:#168b62;color:white;display:grid;place-items:center;cursor:pointer}
+.play-button:disabled{opacity:.45;cursor:wait}
+.play-button svg{width:21px;height:21px;fill:currentColor}
+.play-button.is-playing .play-icon{display:none}
+.play-button .pause-icon{display:none}
+.play-button.is-playing .pause-icon{display:block}
+.wave-area{flex:1;min-width:0;position:relative;padding-top:2px}
+.waveform{height:27px;display:flex;align-items:center;gap:2px;overflow:hidden;opacity:.72}
+.waveform i{display:block;width:3px;min-width:2px;height:var(--h);max-height:25px;border-radius:4px;background:#7e9b8e}
+.audio-card.is-playing .waveform i{background:#168b62}
+.seek{position:absolute;left:0;top:0;width:100%;height:29px;margin:0;opacity:0;cursor:pointer}
+.time-row{display:flex;justify-content:space-between;font-size:10px;color:#7b8794;margin-top:3px;font-variant-numeric:tabular-nums}
+.bunny-frame{position:absolute;width:1px;height:1px;left:-10000px;top:0;border:0;opacity:0;pointer-events:none}
+.notice{margin-top:28px;padding:20px;border-radius:18px;background:#fff8e8;border:1px solid #f4e6c4;text-align:center;color:#86651c;font-size:13px;line-height:1.6}
+footer{text-align:center;padding:20px;color:#9aa3af;font-size:11px}
+@media(max-width:520px){main{padding:24px 12px 48px}.category{padding:17px 13px;border-radius:18px}.audio-card{padding:12px 10px;gap:9px}.status{font-size:9px}.avatar{width:34px;height:34px;flex-basis:34px}.play-button{width:36px;height:36px;flex-basis:36px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="spark">✦</div>
+  <h1>Portal de Ativação Espiritual</h1>
+  <p>Ouça as orações guiadas para alinhar sua frequência com a abundância e a proteção divina.</p>
+</header>
+<main>
+
+      <section class="category">
+        <div class="category-heading">
+          <div class="category-icon">☀</div>
+          <div><h2>Oração da Manhã: Abertura de Portas</h2><p>Ideal para ouvir ao acordar e atrair prosperidade.</p></div>
+        </div>
+        <div class="audio-list">
+          <article class="audio-card" data-player-index="1">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 1</strong>
+                <span class="status" id="status-1">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 1" id="play-1" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-1" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 1">
+                  <div class="time-row"><span id="current-1">0:00</span><span id="duration-1">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-1" src="https://player.mediadelivery.net/embed/836499/a93b9ed8-7ee9-4356-864d-5e5cb49e2844?autoplay=false&preload=false&responsive=true" title="Áudio 1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="2">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 2</strong>
+                <span class="status" id="status-2">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 2" id="play-2" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-2" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 2">
+                  <div class="time-row"><span id="current-2">0:00</span><span id="duration-2">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-2" src="https://player.mediadelivery.net/embed/836499/bcb5e094-b345-46d6-ae9a-dd75164acc76?autoplay=false&preload=false&responsive=true" title="Áudio 2" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="3">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 3</strong>
+                <span class="status" id="status-3">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 3" id="play-3" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-3" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 3">
+                  <div class="time-row"><span id="current-3">0:00</span><span id="duration-3">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-3" src="https://player.mediadelivery.net/embed/836499/e24a958b-b666-44a7-805d-06eb235f1142?autoplay=false&preload=false&responsive=true" title="Áudio 3" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="4">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 4</strong>
+                <span class="status" id="status-4">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 4" id="play-4" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-4" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 4">
+                  <div class="time-row"><span id="current-4">0:00</span><span id="duration-4">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-4" src="https://player.mediadelivery.net/embed/836499/757423d2-1678-4571-8163-55543d1d81b9?autoplay=false&preload=false&responsive=true" title="Áudio 4" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="5">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 5</strong>
+                <span class="status" id="status-5">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 5" id="play-5" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-5" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 5">
+                  <div class="time-row"><span id="current-5">0:00</span><span id="duration-5">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-5" src="https://player.mediadelivery.net/embed/836499/dcc19377-2c07-42b1-ab72-7c3f17d1c433?autoplay=false&preload=false&responsive=true" title="Áudio 5" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+        </div>
+      </section>
+
+      <section class="category">
+        <div class="category-heading">
+          <div class="category-icon">☾</div>
+          <div><h2>Oração da Noite: Limpeza e Proteção</h2><p>Para blindar sua casa e família enquanto você dorme.</p></div>
+        </div>
+        <div class="audio-list">
+          <article class="audio-card" data-player-index="6">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 6</strong>
+                <span class="status" id="status-6">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 6" id="play-6" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-6" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 6">
+                  <div class="time-row"><span id="current-6">0:00</span><span id="duration-6">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-6" src="https://player.mediadelivery.net/embed/836499/a606c085-9841-44ad-96b7-05c3d4b5c8ba?autoplay=false&preload=false&responsive=true" title="Áudio 6" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="7">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 7</strong>
+                <span class="status" id="status-7">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 7" id="play-7" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-7" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 7">
+                  <div class="time-row"><span id="current-7">0:00</span><span id="duration-7">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-7" src="https://player.mediadelivery.net/embed/836499/9c56b87d-5901-41ca-a33d-75e2ebbf3126?autoplay=false&preload=false&responsive=true" title="Áudio 7" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="8">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 8</strong>
+                <span class="status" id="status-8">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 8" id="play-8" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-8" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 8">
+                  <div class="time-row"><span id="current-8">0:00</span><span id="duration-8">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-8" src="https://player.mediadelivery.net/embed/836499/ffe22ac9-fecc-4d35-bc1e-d79224789917?autoplay=false&preload=false&responsive=true" title="Áudio 8" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="9">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 9</strong>
+                <span class="status" id="status-9">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 9" id="play-9" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-9" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 9">
+                  <div class="time-row"><span id="current-9">0:00</span><span id="duration-9">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-9" src="https://player.mediadelivery.net/embed/836499/b2dc855f-ba79-4338-9734-189891043f2c?autoplay=false&preload=false&responsive=true" title="Áudio 9" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="10">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 10</strong>
+                <span class="status" id="status-10">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 10" id="play-10" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-10" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 10">
+                  <div class="time-row"><span id="current-10">0:00</span><span id="duration-10">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-10" src="https://player.mediadelivery.net/embed/836499/ced90d95-08ad-4986-81a7-7a5e8e59d78e?autoplay=false&preload=false&responsive=true" title="Áudio 10" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+        </div>
+      </section>
+
+      <section class="category">
+        <div class="category-heading">
+          <div class="category-icon">ϟ</div>
+          <div><h2>Ativação de Emergência Financeira</h2><p>Para momentos de angústia e necessidade urgente.</p></div>
+        </div>
+        <div class="audio-list">
+          <article class="audio-card" data-player-index="11">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 11</strong>
+                <span class="status" id="status-11">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 11" id="play-11" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-11" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 11">
+                  <div class="time-row"><span id="current-11">0:00</span><span id="duration-11">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-11" src="https://player.mediadelivery.net/embed/836499/6939765b-3e6d-4622-afb4-1ccabec4ffd5?autoplay=false&preload=false&responsive=true" title="Áudio 11" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="12">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 12</strong>
+                <span class="status" id="status-12">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 12" id="play-12" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-12" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 12">
+                  <div class="time-row"><span id="current-12">0:00</span><span id="duration-12">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-12" src="https://player.mediadelivery.net/embed/836499/208f1382-a67d-4ef2-ae5b-cbbdb6a41e21?autoplay=false&preload=false&responsive=true" title="Áudio 12" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="13">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 13</strong>
+                <span class="status" id="status-13">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 13" id="play-13" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-13" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 13">
+                  <div class="time-row"><span id="current-13">0:00</span><span id="duration-13">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-13" src="https://player.mediadelivery.net/embed/836499/3416d02d-2741-4a4d-8b5e-67a258fbd487?autoplay=false&preload=false&responsive=true" title="Áudio 13" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="14">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 14</strong>
+                <span class="status" id="status-14">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 14" id="play-14" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-14" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 14">
+                  <div class="time-row"><span id="current-14">0:00</span><span id="duration-14">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-14" src="https://player.mediadelivery.net/embed/836499/cfd9ad05-60fe-4308-9eae-0ed1f87f3921?autoplay=false&preload=false&responsive=true" title="Áudio 14" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+
+          <article class="audio-card" data-player-index="15">
+            <div class="avatar" aria-hidden="true">✦</div>
+            <div class="audio-main">
+              <div class="audio-topline">
+                <strong>Áudio 15</strong>
+                <span class="status" id="status-15">Pronto para ouvir</span>
+              </div>
+              <div class="audio-controls">
+                <button class="play-button" type="button" aria-label="Reproduzir Áudio 15" id="play-15" disabled>
+                  <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+                <div class="wave-area">
+                  <div class="waveform" aria-hidden="true"><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:10px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:21px"></i><i style="--h:14px"></i><i style="--h:25px"></i><i style="--h:10px"></i><i style="--h:18px"></i><i style="--h:12px"></i><i style="--h:22px"></i><i style="--h:8px"></i><i style="--h:16px"></i><i style="--h:11px"></i><i style="--h:23px"></i><i style="--h:14px"></i><i style="--h:19px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:8px"></i><i style="--h:15px"></i><i style="--h:11px"></i><i style="--h:20px"></i><i style="--h:13px"></i><i style="--h:24px"></i><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:12px"></i><i style="--h:22px"></i></div>
+                  <input class="seek" id="seek-15" type="range" min="0" max="100" value="0" aria-label="Progresso de Áudio 15">
+                  <div class="time-row"><span id="current-15">0:00</span><span id="duration-15">--:--</span></div>
+                </div>
+              </div>
+            </div>
+            <iframe class="bunny-frame" id="bunny-15" src="https://player.mediadelivery.net/embed/836499/9cde242d-9fc3-4237-81ac-1eb91f12dee0?autoplay=false&preload=false&responsive=true" title="Áudio 15" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+          </article>
+        </div>
+      </section>
+  <div class="notice">Para melhores resultados, utilize fones de ouvido e procure um lugar tranquilo.<br><strong>A fé é a chave para a manifestação da abundância.</strong></div>
+</main>
+<footer>© 2026 Ciclo de Prosperidade | Portal de Ativação</footer>
+<script>
+(() => {
+  const entries = [];
+  const fmt = s => {
+    if (!Number.isFinite(s) || s < 0) return "0:00";
+    const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+    return `${m}:${String(sec).padStart(2, "0")}`;
+  };
+
+  for (let i = 1; i <= 15; i++) {
+    const iframe = document.getElementById(`bunny-${i}`);
+    const entry = {
+      iframe,
+      player: null,
+      ready: false,
+      button: document.getElementById(`play-${i}`),
+      status: document.getElementById(`status-${i}`),
+      seek: document.getElementById(`seek-${i}`),
+      current: document.getElementById(`current-${i}`),
+      duration: document.getElementById(`duration-${i}`),
+      card: iframe.closest(".audio-card"),
+      durationSeconds: 0
+    };
+    entries.push(entry);
+
+    if (window.playerjs && iframe) {
+      entry.player = new playerjs.Player(iframe);
+      entry.player.on("ready", () => {
+        entry.ready = true;
+        entry.button.disabled = false;
+        entry.status.textContent = "Pronto para ouvir";
+        entry.player.getDuration(d => {
+          const value = Number(d);
+          if (Number.isFinite(value) && value > 0) {
+            entry.durationSeconds = value;
+            entry.duration.textContent = fmt(value);
+          }
+        });
+      });
+      entry.player.on("play", () => {
+        entries.forEach(other => {
+          if (other !== entry && other.player && other.ready) {
+            other.player.pause();
+          }
+        });
+        entry.button.classList.add("is-playing");
+        entry.card.classList.add("is-playing");
+        entry.status.textContent = "Reproduzindo";
+        entry.button.setAttribute("aria-label", `Pausar áudio ${i}`);
+      });
+      entry.player.on("pause", () => {
+        entry.button.classList.remove("is-playing");
+        entry.card.classList.remove("is-playing");
+        entry.status.textContent = "Pausado";
+        entry.button.setAttribute("aria-label", `Reproduzir áudio ${i}`);
+      });
+      entry.player.on("ended", () => {
+        entry.button.classList.remove("is-playing");
+        entry.card.classList.remove("is-playing");
+        entry.seek.value = 0;
+        entry.current.textContent = "0:00";
+        entry.status.textContent = "Concluído";
+      });
+      entry.player.on("timeupdate", data => {
+        let info = data;
+        if (typeof data === "string") {
+          try { info = JSON.parse(data); } catch (_) { info = {}; }
+        }
+        const seconds = Number(info && info.seconds);
+        const total = Number(info && info.duration) || entry.durationSeconds;
+        if (Number.isFinite(seconds)) {
+          entry.current.textContent = fmt(seconds);
+          if (Number.isFinite(total) && total > 0) {
+            entry.durationSeconds = total;
+            entry.duration.textContent = fmt(total);
+            entry.seek.value = String(Math.min(100, Math.max(0, seconds / total * 100)));
+          }
+        }
+      });
+    } else {
+      entry.status.textContent = "Não foi possível carregar o player";
+    }
+
+    entry.button.addEventListener("click", () => {
+      if (!entry.ready || !entry.player) return;
+      if (entry.card.classList.contains("is-playing")) {
+        entry.player.pause();
+      } else {
+        entries.forEach(other => {
+          if (other !== entry && other.player && other.ready) other.player.pause();
+        });
+        entry.player.play();
+      }
+    });
+
+    entry.seek.addEventListener("change", () => {
+      if (!entry.ready || !entry.player || !entry.durationSeconds) return;
+      const target = entry.durationSeconds * Number(entry.seek.value) / 100;
+      entry.player.setCurrentTime(target);
+    });
+  }
+})();
+</script>
+</body>
+</html>
